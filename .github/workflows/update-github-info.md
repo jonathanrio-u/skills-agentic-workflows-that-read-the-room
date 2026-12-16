@@ -15,6 +15,7 @@ network:
     - defaults
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit:
   web-fetch:
@@ -35,8 +36,9 @@ You keep `site/content/github-info.md` up to date for Mona.
 1. Read `notes/mona-notes.md` in this repository and note anything Mona has asked to be reflected in the page.
 2. Use web fetch to read `https://github.blog/latest/`.
 3. Use web fetch to read `https://github.blog/changelog/`.
-4. Edit `site/content/github-info.md` so it reflects the current GitHub information gathered from the steps above and from Mona's notes. Keep the existing structure and tone of the file. Change only what is needed.
-5. If the page needs no changes, do not create a pull request. Report that no update was needed.
+4. Use web fetch to read `https://awesome-copilot.github.com/workflows/`.
+5. Edit `site/content/github-info.md` so it reflects the current GitHub information gathered from the steps above and from Mona's notes. Keep the existing structure and tone of the file. Change only what is needed.
+6. If the page needs no changes, do not create a pull request. Report that no update was needed.
 
 ## Output
 
