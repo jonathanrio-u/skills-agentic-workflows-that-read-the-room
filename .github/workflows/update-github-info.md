@@ -40,4 +40,4 @@ You keep `site/content/github-info.md` up to date for Mona.
 
 ## Output
 
-If you changed `site/content/github-info.md`, create a pull request that only touches that file. Describe the sources you used in the pull request body, and ask Mona to review it.
+Do not write to the default branch directly. If you changed `site/content/github-info.md`, use the `create-pull-request` safe output to open a pull request. The pull request must only change `site/content/github-info.md`. Title it clearly as a GitHub info update. In the pull request body, list the sources you used and ask Mona to review the changes before merging.
